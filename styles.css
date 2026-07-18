@@ -489,6 +489,31 @@ h1, h2, h3, h4, h5, h6 {
   position: relative;
 }
 
+.phone-group {
+  display: flex;
+  align-items: center;
+}
+
+.phone-group .country-code {
+  color: var(--color-accent-gold);
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  padding: 0.8rem 0.5rem 0.8rem 0;
+  border-bottom: 1px solid var(--glass-border);
+  margin-right: 0.5rem;
+  user-select: none;
+}
+
+.phone-group label {
+  left: 2.2rem !important;
+}
+
+.phone-group input:focus ~ label,
+.phone-group input:not(:placeholder-shown) ~ label {
+  left: 0 !important;
+}
+
+
 .form-group input,
 .form-group textarea {
   width: 100%;

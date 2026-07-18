@@ -139,6 +139,7 @@ if (contactForm && formThankYou) {
     const formData = {
       name: document.getElementById('contact-name').value,
       email: document.getElementById('contact-email').value,
+      phone: '+91 ' + document.getElementById('contact-phone').value,
       message: document.getElementById('contact-message').value,
       _captcha: "false",
       _cc: "dglnaresh2015@gmail.com"
